@@ -55,7 +55,9 @@ Start from `.env.example` for local configuration. Never commit `.env` files or 
 
 ## Deployment
 
-Deployment has not been performed. For a Vercel deployment, connect a persistent Postgres provider, set `DATABASE_URL` and a private `SESSION_SECRET` in the deployment environment, then test the live URL and sharing/persistence in a private browser window. Demo sign-in is not real authentication and is not suitable for production user accounts.
+Live app: https://folio-rho-woad.vercel.app (Vercel with Neon Postgres).
+
+To deploy your own copy on Vercel, connect a persistent Postgres provider, set `DATABASE_URL` and a private `SESSION_SECRET` in the deployment environment, then test the live URL and sharing/persistence in a private browser window. Demo sign-in is not real authentication and is not suitable for production user accounts.
 
 ## Known limits
 
