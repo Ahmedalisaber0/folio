@@ -10,16 +10,19 @@ Keep the app small and explainable; enforce permissions and sanitization on the 
 - `lib/documents.ts` is the permission boundary. Pages and client UI call existing API routes rather than duplicating access rules.
 - TipTap stores formatted HTML. `lib/sanitize.ts` remains the allowlist boundary for writes.
 - Autosave waits 800 ms after editing and serializes writes against the document version. A `409` asks the user to load the latest version or explicitly keep their draft.
-- PGlite is convenient for local work; it is not persistent Vercel storage. Deployment needs Postgres and a private session secret.
+- PGlite is convenient for local work; it is not persistent Vercel storage. The live app uses Neon Postgres and a private session secret.
 - Demo identities make sharing easy to demonstrate but are not authentication for real users.
 - Plain CSS and system fonts avoid a UI framework and external font dependency.
 
 ## Deliberate cuts
 
-No live co-editing, comments, version history, images, tables, real authentication, or deployed environment.
+- Live co-editing would have taken most of the time available. Conflict detection protects work in the meantime.
+- Real authentication was replaced by demo accounts so sharing is easy to review.
+- Comments, version history, images and tables were left out to keep the scope small.
 
-## Next 2–4 hours
+## Next 2-4 hours
 
-1. Complete local checks and manually test the editor, import formats, sharing, and conflict flow in a browser.
-2. Walk through the code and update the AI workflow notes with Ahmed's own contributions and review.
-3. If Ahmed chooses, push the reviewed commit; then Ahmed can connect Vercel and Neon from the browser and verify the live app.
+1. Real sign-in
+2. Live presence and co-editing
+3. Version history
+4. End-to-end browser tests in CI
