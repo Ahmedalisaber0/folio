@@ -1,32 +1,35 @@
-# Submission status
+# Submission
+
+**Live app:** https://folio-rho-woad.vercel.app
+
+**Source:** https://github.com/Ahmedalisaber0/folio
+
+**Walkthrough video:** not included
 
 ## Included
 
-- Next.js/TypeScript application with a document dashboard and TipTap editor
-- Passwordless demo-account picker
-- Owner/editor/viewer access and owner-managed sharing
-- `.txt`, `.md`, and `.docx` import support (up to 2 MB)
-- Version-checked autosave and conflict handling
-- Backend tests for permission rules, saves, sanitization, and imports
+- Source code and 17 automated tests
+- `README.md`: setup, demo accounts and deployment
+- `ARCHITECTURE.md`: priorities, decisions and cuts
+- `AI_WORKFLOW.md`: how AI tools were used and checked
+- `PROMPT.md`: the specification given to the coding assistant
 
-## Live URL
+## Demo accounts (no password)
 
-Not deployed. Ahmed plans to connect Vercel and Neon from the browser after reviewing and pushing the local commit.
+- Alice Morgan: alice@folio.test
+- Bob Chen: bob@folio.test
+- Carol Diaz: carol@folio.test
 
-## Demo accounts
+## Working
 
-- Alice Morgan — `alice@folio.test`
-- Bob Chen — `bob@folio.test`
-- Carol Diaz — `carol@folio.test`
+Document creation, renaming, rich-text editing, autosave and deletion; `.txt`, `.md` and `.docx` import up to 2 MB; owner, editor and viewer access; conflict handling; Postgres persistence.
 
-Demo sign-in has no password and is not real authentication.
+## Incomplete
 
-## Verification
+- The walkthrough video is missing.
+- Sign-in is a demo account picker, not real authentication.
+- There is no live co-editing or version history, and images and tables are not supported.
 
-Pending local execution of tests, typecheck, production build, and the requested browser flows. Update this section with the exact checks completed and anything not tested.
+## Next 2-4 hours
 
-## Incomplete / next
-
-- No deployment or live URL yet.
-- Add Ahmed's confirmed personal changes/rejections/verifications to [AI_WORKFLOW.md](./AI_WORKFLOW.md).
-- Verify create/rename/format/refresh, all three import types, viewer/editor access, role changes, revocation, and a two-tab `409` conflict.
+Real sign-in, live presence and co-editing, version history, and end-to-end browser tests in CI.
